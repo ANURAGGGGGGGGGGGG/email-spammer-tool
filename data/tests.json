@@ -1,0 +1,222 @@
+{
+  "tests": [
+    {
+      "id": "cc3de6f7-befc-4128-af88-3e40657436eb",
+      "code": "90552BD4",
+      "userEmail": "anuragmahanta730@gmail.com",
+      "recipients": [
+        {
+          "provider": "Gmail",
+          "email": "anuragmahanta730@gmail.com"
+        }
+      ],
+      "status": "completed",
+      "startedAt": "2025-10-17T14:33:07.409Z",
+      "completedAt": "2025-10-17T14:38:17.481Z",
+      "results": {
+        "Gmail:anuragmahanta730@gmail.com": {
+          "provider": "Gmail",
+          "email": "anuragmahanta730@gmail.com",
+          "received": false,
+          "folder": "not_found",
+          "subject": null,
+          "date": null,
+          "meta": {
+            "error": "client.list(...) is not a function or its return value is not async iterable"
+          }
+        }
+      },
+      "score": 0,
+      "shareUrl": "http://localhost:3000/report/cc3de6f7-befc-4128-af88-3e40657436eb"
+    },
+    {
+      "id": "90a1a925-ed91-4de4-9c06-b30fc3bf3b4d",
+      "code": "B2F9CAB2",
+      "userEmail": "anuragmahanta730@gmail.com",
+      "recipients": [
+        {
+          "provider": "Gmail",
+          "email": "anuragmahanta730@gmail.com"
+        }
+      ],
+      "status": "completed",
+      "startedAt": "2025-10-17T14:38:34.346Z",
+      "completedAt": "2025-10-17T14:43:44.976Z",
+      "results": {
+        "Gmail:anuragmahanta730@gmail.com": {
+          "provider": "Gmail",
+          "email": "anuragmahanta730@gmail.com",
+          "received": false,
+          "folder": "not_found",
+          "subject": null,
+          "date": null,
+          "meta": {
+            "error": "client.list(...) is not a function or its return value is not async iterable"
+          }
+        }
+      },
+      "score": 0,
+      "shareUrl": "http://localhost:3000/report/90a1a925-ed91-4de4-9c06-b30fc3bf3b4d"
+    },
+    {
+      "id": "e1cb2300-6969-4c39-9510-45635b07f857",
+      "code": "DA1440EB",
+      "userEmail": "anuragmahanta730@gmail.com",
+      "recipients": [
+        {
+          "provider": "Gmail",
+          "email": "anuragmahanta730@gmail.com"
+        }
+      ],
+      "status": "completed",
+      "startedAt": "2025-10-17T15:16:20.855Z",
+      "completedAt": "2025-10-17T15:21:37.074Z",
+      "results": {
+        "Gmail:anuragmahanta730@gmail.com": {
+          "provider": "Gmail",
+          "email": "anuragmahanta730@gmail.com",
+          "received": false,
+          "folder": "not_found",
+          "subject": null,
+          "date": null,
+          "meta": {}
+        }
+      },
+      "score": 0,
+      "shareUrl": "http://localhost:3000/report/e1cb2300-6969-4c39-9510-45635b07f857"
+    },
+    {
+      "id": "bcd7702b-71ba-4f9a-b872-b75cb89407d7",
+      "code": "99281095",
+      "userEmail": "anuragmahanta730@gmail.com",
+      "recipients": [
+        {
+          "provider": "gmail",
+          "email": "anuragmahanta730@gmail.com"
+        }
+      ],
+      "status": "completed",
+      "startedAt": "2025-10-17T15:38:57.712Z",
+      "completedAt": "2025-10-17T15:44:11.608Z",
+      "results": {
+        "gmail:anuragmahanta730@gmail.com": {
+          "provider": "gmail",
+          "email": "anuragmahanta730@gmail.com",
+          "received": false,
+          "folder": "not_found",
+          "subject": null,
+          "date": null,
+          "meta": {}
+        }
+      },
+      "score": 0,
+      "shareUrl": "http://localhost:3000/report/bcd7702b-71ba-4f9a-b872-b75cb89407d7"
+    },
+    {
+      "id": "c5dbf38e-4377-4655-808b-e5731ccfedac",
+      "code": "C2FC193F",
+      "userEmail": "anuragmahanta730@gmail.com",
+      "recipients": [
+        {
+          "provider": "Provider 1",
+          "email": "not-configured@example.com"
+        },
+        {
+          "provider": "Provider 2",
+          "email": "not-configured@example.com"
+        },
+        {
+          "provider": "Provider 3",
+          "email": "not-configured@example.com"
+        },
+        {
+          "provider": "Provider 4",
+          "email": "not-configured@example.com"
+        },
+        {
+          "provider": "Provider 5",
+          "email": "not-configured@example.com"
+        }
+      ],
+      "status": "completed",
+      "startedAt": "2025-10-17T15:47:22.614Z",
+      "completedAt": "2025-10-17T15:47:23.647Z",
+      "results": {
+        "Provider 1:not-configured@example.com": {
+          "provider": "Provider 1",
+          "email": "not-configured@example.com",
+          "received": false,
+          "folder": "not_configured",
+          "subject": null,
+          "date": null,
+          "meta": {}
+        },
+        "Provider 2:not-configured@example.com": {
+          "provider": "Provider 2",
+          "email": "not-configured@example.com",
+          "received": false,
+          "folder": "not_configured",
+          "subject": null,
+          "date": null,
+          "meta": {}
+        },
+        "Provider 3:not-configured@example.com": {
+          "provider": "Provider 3",
+          "email": "not-configured@example.com",
+          "received": false,
+          "folder": "not_configured",
+          "subject": null,
+          "date": null,
+          "meta": {}
+        },
+        "Provider 4:not-configured@example.com": {
+          "provider": "Provider 4",
+          "email": "not-configured@example.com",
+          "received": false,
+          "folder": "not_configured",
+          "subject": null,
+          "date": null,
+          "meta": {}
+        },
+        "Provider 5:not-configured@example.com": {
+          "provider": "Provider 5",
+          "email": "not-configured@example.com",
+          "received": false,
+          "folder": "not_configured",
+          "subject": null,
+          "date": null,
+          "meta": {}
+        }
+      },
+      "score": 0,
+      "shareUrl": "http://localhost:3000/report/c5dbf38e-4377-4655-808b-e5731ccfedac"
+    },
+    {
+      "id": "6cf7ffc1-2af3-47b1-af2e-c6fa1a11c3f5",
+      "code": "D50003B8",
+      "userEmail": "anuragmahanta730@gmail.com",
+      "recipients": [
+        {
+          "provider": "Gmail",
+          "email": "anuragmahanta730@gmail.com"
+        }
+      ],
+      "status": "completed",
+      "startedAt": "2025-10-17T16:29:44.220Z",
+      "completedAt": "2025-10-17T16:30:13.013Z",
+      "results": {
+        "Gmail:anuragmahanta730@gmail.com": {
+          "provider": "Gmail",
+          "email": "anuragmahanta730@gmail.com",
+          "received": true,
+          "folder": "inbox",
+          "subject": null,
+          "date": null,
+          "meta": {}
+        }
+      },
+      "score": 100,
+      "shareUrl": "http://localhost:3000/report/6cf7ffc1-2af3-47b1-af2e-c6fa1a11c3f5"
+    }
+  ]
+}
